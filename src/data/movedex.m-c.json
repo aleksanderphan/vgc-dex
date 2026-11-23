@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T14:39:17.035Z",
+  "generatedAt": "2026-11-23T17:16:31.063Z",
   "source": "PokéAPI (pokeapi.co) v2",
   "moveCount": 302,
   "abilityCount": 118,
@@ -341,8 +341,8 @@
           "change": 1
         }
       ],
-      "effect": "The user toys with the target and attacks it using light and fluid dance steps. This also boosts the user's Speed stat.",
-      "longEffect": "The user toys with the target and attacks it using light and fluid dance steps. This also boosts the user's Speed stat.",
+      "effect": "The user toys with the target and attacks it using light and fluid dance steps. This also boosts the user’s Speed stat.",
+      "longEffect": "The user toys with the target and attacks it using light and fluid dance steps. This also boosts the user’s Speed stat.",
       "notes": []
     },
     {
@@ -375,8 +375,8 @@
           "change": -1
         }
       ],
-      "effect": "The user shoots its own armor out as blazing projectiles. This also lowers the user’s Defense and Sp. Def stats.",
-      "longEffect": "The user shoots its own armor out as blazing projectiles. This also lowers the user’s Defense and Sp. Def stats.",
+      "effect": "The user attacks by shooting off its own armor as blazing projectiles. This also lowers the user’s Defense and Sp. Def stats for a short time.",
+      "longEffect": "The user attacks by shooting off its own armor as blazing projectiles. This also lowers the user’s Defense and Sp. Def stats for a short time.",
       "notes": []
     },
     {
@@ -505,8 +505,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user launches countless toxic barbs to inflict damage. This may also poison the target. This move’s power is doubled if the target is already poisoned.",
-      "longEffect": "The user launches countless toxic barbs to inflict damage. This may also poison the target. This move’s power is doubled if the target is already poisoned.",
+      "effect": "The user attacks by launching countless toxic barbs, which may also poison targets. This move’s power is doubled if a target is already poisoned.",
+      "longEffect": "The user attacks by launching countless toxic barbs, which may also poison targets. This move’s power is doubled if a target is already poisoned.",
       "notes": []
     },
     {
@@ -605,8 +605,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user focuses its bitter feelings toward the world of the living into a slashing attack. The user's HP is restored by up to half the damage taken by the target.",
-      "longEffect": "The user focuses its bitter feelings toward the world of the living into a slashing attack. The user's HP is restored by up to half the damage taken by the target.",
+      "effect": "The user attacks by focusing all its bitter feelings toward this world into the tip of its blade. The user’s HP will be restored by a portion of the damage dealt.",
+      "longEffect": "The user attacks by focusing all its bitter feelings toward this world into the tip of its blade. The user’s HP will be restored by a portion of the damage dealt.",
       "notes": []
     },
     {
@@ -2945,8 +2945,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user swings its whole body around to attack with its huge hammer. This move can't be used twice in a row.",
-      "longEffect": "The user swings its whole body around to attack with its huge hammer. This move can't be used twice in a row.",
+      "effect": "The user attacks by swinging its whole body around to attack with its huge hammer. This move cannot be used again for a short time after the blow is dealt.",
+      "longEffect": "The user attacks by swinging its whole body around to attack with its huge hammer. This move cannot be used again for a short time after the blow is dealt.",
       "notes": []
     },
     {
@@ -2970,8 +2970,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user throws its entire body into a reckless charge. After this move is used, attacks on the user cannot miss and will inflict double damage until the user’s next turn.",
-      "longEffect": "The user throws its entire body into a reckless charge. After this move is used, attacks on the user cannot miss and will inflict double damage until the user’s next turn.",
+      "effect": "The user attacks by throwing its entire body into a reckless charge. However, the user is left wide open and unable to move for a short time.",
+      "longEffect": "The user attacks by throwing its entire body into a reckless charge. However, the user is left wide open and unable to move for a short time.",
       "notes": []
     },
     {
@@ -3655,8 +3655,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user covers its feet in thin ice and twirls around, slamming into the target. This move's spinning motion also destroys the terrain.",
-      "longEffect": "The user covers its feet in thin ice and twirls around, slamming into the target. This move's spinning motion also destroys the terrain.",
+      "effect": "The user covers its feet in thin ice and twirls around, slamming into the target. This move’s spinning motion also destroys the terrain.",
+      "longEffect": "The user covers its feet in thin ice and twirls around, slamming into the target. This move’s spinning motion also destroys the terrain.",
       "notes": []
     },
     {
@@ -3785,8 +3785,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user attacks with myriad fireballs. This may also leave the target with a burn. This move's power is doubled if the target has a status condition.",
-      "longEffect": "The user attacks with myriad fireballs. This may also leave the target with a burn. This move's power is doubled if the target has a status condition.",
+      "effect": "The user attacks with myriad fireballs. This may also leave the target with a burn. This move’s power is doubled if the target has a status condition.",
+      "longEffect": "The user attacks with myriad fireballs. This may also leave the target with a burn. This move’s power is doubled if the target has a status condition.",
       "notes": []
     },
     {
@@ -4069,8 +4069,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user attacks to avenge its allies. The more defeated allies there are in the user's party, the greater the move's power.",
-      "longEffect": "The user attacks to avenge its allies. The more defeated allies there are in the user's party, the greater the move's power.",
+      "effect": "The user attacks to avenge its allies. The more defeated allies there are in the user’s party, the greater the move’s power.",
+      "longEffect": "The user attacks to avenge its allies. The more defeated allies there are in the user’s party, the greater the move’s power.",
       "notes": []
     },
     {
@@ -4334,8 +4334,8 @@
           "change": -2
         }
       ],
-      "effect": "The user attacks by unleashing a peculiar light that even affects the mind. This also harshly lowers the target's Sp. Def stat.",
-      "longEffect": "The user attacks by unleashing a peculiar light that even affects the mind. This also harshly lowers the target's Sp. Def stat.",
+      "effect": "The user attacks by unleashing a peculiar light that even affects the mind. This also harshly lowers the target’s Sp. Def stat.",
+      "longEffect": "The user attacks by unleashing a peculiar light that even affects the mind. This also harshly lowers the target’s Sp. Def stat.",
       "notes": []
     },
     {
@@ -4444,8 +4444,8 @@
           "change": -1
         }
       ],
-      "effect": "The user attacks by throwing out a mass of coins. This also lowers the user's Sp. Atk stat. Money is earned after the battle.",
-      "longEffect": "The user attacks by throwing out a mass of coins. This also lowers the user's Sp. Atk stat. Money is earned after the battle.",
+      "effect": "The user attacks by throwing out a mass of coins. This also lowers the user’s Sp. Atk stat for a short time. If a target is successfully struck, you will earn money.",
+      "longEffect": "The user attacks by throwing out a mass of coins. This also lowers the user’s Sp. Atk stat for a short time. If a target is successfully struck, you will earn money.",
       "notes": [
         "Hits both opponents in doubles and lowers the user's Special Attack by one stage."
       ]
@@ -4471,8 +4471,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user fires a blast of tea that it mixed. The user's HP is restored by up to half the damage taken by the target. This may also leave the target with a burn.",
-      "longEffect": "The user fires a blast of tea that it mixed. The user's HP is restored by up to half the damage taken by the target. This may also leave the target with a burn.",
+      "effect": "The user fires a blast of tea that it mixed. The user’s HP is restored by up to half the damage taken by the target. This may also leave the target with a burn.",
+      "longEffect": "The user fires a blast of tea that it mixed. The user’s HP is restored by up to half the damage taken by the target. This may also leave the target with a burn.",
       "notes": []
     },
     {
@@ -4670,8 +4670,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user performs a spin attack that can also eliminate the effects of such moves as Bind, Wrap, and Leech Seed. This also poisons opposing Pokémon.",
-      "longEffect": "The user performs a spin attack that can also eliminate the effects of such moves as Bind, Wrap, and Leech Seed. This also poisons opposing Pokémon.",
+      "effect": "The user attacks by spinning about. This leaves targets poisoned and also increases the user’s movement speed for a short time.",
+      "longEffect": "The user attacks by spinning about. This leaves targets poisoned and also increases the user’s movement speed for a short time.",
       "notes": []
     },
     {
@@ -5527,8 +5527,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user converts its rage into energy to attack. The more times the user has been hit by attacks, the greater the move's power.",
-      "longEffect": "The user converts its rage into energy to attack. The more times the user has been hit by attacks, the greater the move's power.",
+      "effect": "The user attacks by converting its rage into energy. The more times the user has been hit by attacks, the greater this move’s power.",
+      "longEffect": "The user attacks by converting its rage into energy. The more times the user has been hit by attacks, the greater this move’s power.",
       "notes": []
     },
     {
@@ -5915,8 +5915,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user salt cures the target, inflicting damage every turn. Steel and Water types are more strongly affected by this move.",
-      "longEffect": "The user salt cures the target, inflicting damage every turn. Steel and Water types are more strongly affected by this move.",
+      "effect": "The user attacks by salt-curing targets to inflict continual damage. Water and Steel types are more strongly affected by this move.",
+      "longEffect": "The user attacks by salt-curing targets to inflict continual damage. Water and Steel types are more strongly affected by this move.",
       "notes": []
     },
     {
@@ -6740,8 +6740,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user swings its stone axes at the target. Stone splinters left behind by this attack float around the target.",
-      "longEffect": "The user swings its stone axes at the target. Stone splinters left behind by this attack float around the target.",
+      "effect": "The user attacks by swinging its stone axes at targets. Stone splinters left behind by this attack float around the targets.",
+      "longEffect": "The user attacks by swinging its stone axes at targets. Stone splinters left behind by this attack float around the targets.",
       "notes": []
     },
     {
@@ -7227,8 +7227,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "Spurred by desperation, the user attacks the target. This move's power is doubled if the user's previous move failed.",
-      "longEffect": "Spurred by desperation, the user attacks the target. This move's power is doubled if the user's previous move failed.",
+      "effect": "Spurred by desperation, the user attacks the target. This move’s power is doubled if the user’s previous move failed.",
+      "longEffect": "Spurred by desperation, the user attacks the target. This move’s power is doubled if the user’s previous move failed.",
       "notes": []
     },
     {
@@ -7432,8 +7432,8 @@
           "change": 1
         }
       ],
-      "effect": "The user blows out raging flames as if singing a song, scorching the target. This also boosts the user's Sp. Atk stat.",
-      "longEffect": "The user blows out raging flames as if singing a song, scorching the target. This also boosts the user's Sp. Atk stat.",
+      "effect": "The user blows out raging flames as if singing a song, scorching the target. This also boosts the user’s Sp. Atk stat.",
+      "longEffect": "The user blows out raging flames as if singing a song, scorching the target. This also boosts the user’s Sp. Atk stat.",
       "notes": []
     },
     {
@@ -7641,8 +7641,8 @@
       "flinchChance": 0,
       "statChance": 0,
       "statChanges": [],
-      "effect": "The user reacts to the target's movement and strikes with the heel of its palm, making the target flinch. This move fails if the target is not readying a priority move.",
-      "longEffect": "The user reacts to the target's movement and strikes with the heel of its palm, making the target flinch. This move fails if the target is not readying a priority move.",
+      "effect": "The user reacts to the target’s movement and strikes with the heel of its palm, making the target flinch. This move fails if the target is not readying a priority move.",
+      "longEffect": "The user reacts to the target’s movement and strikes with the heel of its palm, making the target flinch. This move fails if the target is not readying a priority move.",
       "notes": []
     },
     {
