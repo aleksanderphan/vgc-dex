@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T17:16:32.899Z",
+  "generatedAt": "2026-11-30T18:15:54.459Z",
   "source": "PokéAPI (pokeapi.co) v2",
   "itemCount": 113,
   "items": [
@@ -19,8 +19,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/absolite-z.png",
       "flingPower": 80,
-      "effect": "",
-      "longEffect": "",
+      "effect": "One of a variety of mysterious Mega Stones. An Absol holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. An Absol holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -119,8 +119,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/baxcalibrite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Baxcalibur holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Baxcalibur holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -201,8 +201,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chandelurite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Chandelure holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Chandelure holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -273,8 +273,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clefablite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Clefable holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Clefable holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -313,8 +313,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/delphoxite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Delphox holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Delphox holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -323,8 +323,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragoninite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Dragonite holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Dragonite holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -333,8 +333,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/drampanite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Drampa holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Drampa holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -363,8 +363,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/excadrite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. An Excadrill holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. An Excadrill holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -393,8 +393,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/floettite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A special Floette holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A special Floette holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -413,8 +413,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/froslassite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Froslass holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Froslass holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -443,8 +443,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/garchompite-z.png",
       "flingPower": 80,
-      "effect": "",
-      "longEffect": "",
+      "effect": "One of a variety of mysterious Mega Stones. A Garchomp holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Garchomp holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -483,8 +483,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/glimmoranite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Glimmora holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Glimmora holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -493,8 +493,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/golisopite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Golisopod holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Golisopod holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -513,8 +513,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/greninjite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Greninja holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Greninja holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -660,8 +660,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lucarionite-z.png",
       "flingPower": 80,
-      "effect": "",
-      "longEffect": "",
+      "effect": "One of a variety of mysterious Mega Stones. A Lucario holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Lucario holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -680,8 +680,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/malamarite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Malamar holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Malamar holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -720,8 +720,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meganiumite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Meganium holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Meganium holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -856,8 +856,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pyroarite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Pyroar holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Pyroar holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -866,8 +866,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/raichunite-x.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -876,8 +876,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/raichunite-y.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Raichu holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -969,8 +969,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scovillainite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Scovillain holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Scovillain holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -979,8 +979,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scraftinite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Scrafty holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Scrafty holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
@@ -1074,8 +1074,8 @@
       "category": "mega-stones",
       "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/staraptite.png",
       "flingPower": 80,
-      "effect": "Held: lets the matching Pokémon Mega Evolve.",
-      "longEffect": "Held: lets the matching Pokémon Mega Evolve.",
+      "effect": "One of a variety of mysterious Mega Stones. A Staraptor holding this stone will be able to Mega Evolve during battle.",
+      "longEffect": "One of a variety of mysterious Mega Stones. A Staraptor holding this stone will be able to Mega Evolve during battle.",
       "notes": []
     },
     {
